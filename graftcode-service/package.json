@@ -1,0 +1,19 @@
+{
+  "name": "resqflow-graftcode-service",
+  "version": "1.0.0",
+  "description": "ResQFlow Emergency Response & Coordination Backend Service for Graftcode Gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "gg ./package.json --projectKey %GC_PROJECT_KEY%",
+    "start:linux": "gg ./package.json --projectKey $GC_PROJECT_KEY"
+  },
+  "keywords": [
+    "graftcode",
+    "mcp",
+    "emergency-response",
+    "resqflow",
+    "ai-agent"
+  ],
+  "author": "ResQFlow Team",
+  "license": "ISC"
+}

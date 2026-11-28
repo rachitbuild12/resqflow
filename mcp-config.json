@@ -1,0 +1,24 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema.json",
+  "mcpServers": {
+    "graftcode-gateway": {
+      "url": "http://localhost:81/mcp",
+      "transport": "streamable-http",
+      "description": "Graftcode Gateway native Model Context Protocol (MCP) endpoint running the ResQFlow backend module"
+    },
+    "resqflow-streamable-http": {
+      "url": "http://localhost:3000/api/mcp",
+      "transport": "streamable-http",
+      "description": "ResQFlow Next.js Streamable HTTP JSON-RPC 2.0 MCP server exposing 11 public emergency coordination methods"
+    },
+    "resqflow-stdio-bridge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:81/mcp"
+      ],
+      "description": "Stdio-to-HTTP bridge for legacy stdio-only MCP clients"
+    }
+  }
+}
